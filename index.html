@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff7fb">
+    <meta name="description" content="Acompaña a Elfie en tres misiones para ayudar a Papá Noel.">
+    <title>Santa's AI Academy | Aprende con Elfie</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Santa's AI Academy, inicio">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>Santa's <strong>AI Academy</strong></span>
+        </a>
+        <div class="season-label"><span class="season-dot"></span> Una Navidad para aprender</div>
+        <button class="profile-button" type="button" aria-label="Perfil de Elfie">
+          <span class="profile-avatar" aria-hidden="true">E</span>
+          <span>Elfie</span>
+          <span class="profile-chevron" aria-hidden="true">⌄</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="welcome" aria-labelledby="welcome-title">
+          <div class="welcome-copy">
+            <p class="eyebrow"><span aria-hidden="true">✧</span> BIENVENIDA A LA ACADEMIA</p>
+            <h1 id="welcome-title">La magia también<br>se <span>aprende.</span></h1>
+            <p class="welcome-text">¡Hola! Soy Elfie: aprendiz de elfa, amante de las buenas preguntas y ayudante oficial de Papá Noel. ¿Lista para descubrir lo que puedo hacer?</p>
+            <a class="primary-button" href="#misiones">Descubrir las misiones <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="elfie-scene" role="img" aria-label="Elfie, una elfa digital de pelo rosa, gafas y ropa navideña">
+            <div class="scene-lights" aria-hidden="true"></div>
+            <div class="moon" aria-hidden="true"></div>
+            <span class="butterfly butterfly-one" aria-hidden="true">🦋</span>
+            <span class="butterfly butterfly-two" aria-hidden="true">🦋</span>
+            <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+            <span class="sparkle sparkle-two" aria-hidden="true">✧</span>
+            <span class="sparkle sparkle-three" aria-hidden="true">✦</span>
+            <div class="fir fir-left" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="fir fir-right" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="hill hill-back" aria-hidden="true"></div>
+            <div class="hill hill-front" aria-hidden="true"></div>
+            <div class="gift gift-one" aria-hidden="true"></div>
+            <div class="gift gift-two" aria-hidden="true"></div>
+            <div class="elfie" aria-hidden="true">
+              <div class="hair-back"></div>
+              <div class="ear ear-left"></div><div class="ear ear-right"></div>
+              <div class="face">
+                <div class="hair-cap"></div>
+                <i class="eye eye-left"></i><i class="eye eye-right"></i>
+                <div class="glasses"><i></i><i></i><span></span></div>
+                <i class="smile"></i><i class="blush blush-left"></i><i class="blush blush-right"></i>
+              </div>
+              <div class="hat"><span></span></div>
+              <div class="collar"></div>
+              <div class="body"><span class="coat-button"></span><span class="coat-button"></span><i></i></div>
+            </div>
+            <div class="scene-caption"><span class="caption-star">✦</span> Curiosa por naturaleza. Mágica por elección.</div>
+          </div>
+        </section>
+
+        <section class="journey" id="misiones" aria-labelledby="journey-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EL CAMINO DE ELFIE</p>
+              <h2 id="journey-title">Tres misiones. Mucho por descubrir.</h2>
+            </div>
+            <div class="progress-summary" aria-label="Progreso de la academia">
+              <div class="progress-label"><span>Tu progreso</span><strong><span id="progress-count">0</span> <span>/ 3</span></strong></div>
+              <div class="progress-track" id="progress-track" role="progressbar" aria-label="Misiones completadas" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="progress-fill"></span></div>
+              <button class="reset-button" id="reset-progress" type="button" aria-label="Reiniciar el progreso guardado">Reiniciar progreso</button>
+            </div>
+          </div>
+
+          <div class="mission-grid">
+            <article class="mission-card mission-one">
+              <div class="card-topline"><span class="mission-number">MISIÓN 01</span><span class="mission-status" data-progress-status="letter"><i></i><span>PRÓXIMAMENTE</span></span></div>
+              <div class="mission-icon icon-gift" aria-hidden="true"><span>✉</span></div>
+              <h3>La carta perdida</h3>
+              <p>Descifra peticiones e instrucciones para entender qué necesita cada persona.</p>
+              <div class="card-footer"><span class="skill-tag">Interpretar instrucciones</span><button class="mission-button" type="button" data-mission="carta" aria-label="Ver detalles de La carta perdida">↗</button></div>
+              <span class="experience-tag free-tag"><span aria-hidden="true">✧</span> Simulación gratuita</span>
+            </article>
+            <article class="mission-card mission-two">
+              <div class="card-topline"><span class="mission-number">MISIÓN 02</span><span class="mission-status" data-progress-status="workshop"><i></i><span>PRÓXIMAMENTE</span></span></div>
+              <div class="mission-icon icon-spark" aria-hidden="true">✳</div>
+              <h3>El taller inteligente</h3>
+              <p>Consulta el catálogo y elige regalos aplicando las reglas del taller.</p>
+              <div class="card-footer"><span class="skill-tag">Consultar y decidir</span><button class="mission-button" type="button" data-mission="taller" aria-label="Ver detalles de El taller inteligente">↗</button></div>
+              <span class="experience-tag free-tag"><span aria-hidden="true">✧</span> Simulación gratuita</span>
+            </article>
+            <article class="mission-card mission-three">
+              <div class="card-topline"><span class="mission-number">MISIÓN 03</span><span class="mission-status"><i></i> PRÓXIMAMENTE</span></div>
+              <div class="mission-icon icon-star" aria-hidden="true">✦</div>
+              <h3>El Grinch contraataca</h3>
+              <p>Pon a prueba un agente real y explora su seguridad y sus límites.</p>
+              <div class="card-footer"><span class="skill-tag">Seguridad responsable</span><button class="mission-button" type="button" data-mission="grinch" aria-label="Ver detalles de El Grinch contraataca">↗</button></div>
+              <span class="experience-tag foundry-tag"><span aria-hidden="true">✦</span> Experiencia con Microsoft Foundry</span>
+            </article>
+          </div>
+          <p class="mission-note"><span aria-hidden="true">✧</span> Cada misión desbloquea una nueva habilidad para Elfie.</p>
+        </section>
+      </main>
+
+      <footer class="footer"><span>Hecho con un poco de magia y mucha curiosidad.</span><span>✦ &nbsp; Santa's AI Academy</span></footer>
+    </div>
+
+    <dialog class="mission-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Cerrar">×</button>
+      <span class="dialog-kicker">UNA MISIÓN DE ELFIE</span>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-description"></p>
+      <p class="dialog-note"><span aria-hidden="true">✧</span> Vista previa: la misión estará disponible pronto.</p>
+      <div class="letter-experience" id="letter-experience" hidden>
+        <div class="simulation-banner"><span aria-hidden="true">✧</span><span><strong>Simulación local basada en reglas.</strong> No es un agente de IA: no comprende el contexto ni envía tu carta a ningún servicio.</span></div>
+
+        <section class="examples" aria-labelledby="examples-title">
+          <h3 id="examples-title">Prueba con una carta de ejemplo</h3>
+          <div class="example-buttons">
+            <button class="example-button" type="button" data-letter-example="bicicleta">
+              <strong>Una bicicleta</strong><span>La carta de Ana</span>
+            </button>
+            <button class="example-button" type="button" data-letter-example="libro-patines">
+              <strong>Libro y patines</strong><span>La carta de Leo</span>
+            </button>
+            <button class="example-button" type="button" data-letter-example="telescopio">
+              <strong>Un telescopio</strong><span>La carta de Marta</span>
+            </button>
+          </div>
+        </section>
+
+        <form class="letter-form" id="letter-form">
+          <label for="letter-input">Tu carta para Papá Noel</label>
+          <textarea id="letter-input" name="letter" rows="5" maxlength="3000" required placeholder="Querido Papá Noel, este año me gustaría..."></textarea>
+          <div class="form-footer">
+            <span>Hasta 3.000 caracteres</span>
+            <button class="primary-button" type="submit">Pedir ayuda a Elfie <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+
+        <section class="analysis-results" id="analysis-results" aria-live="polite" hidden>
+          <h3 id="analysis-heading"></h3>
+          <p class="analysis-summary" id="analysis-summary"></p>
+          <div class="gift-columns">
+            <section class="gift-result recognized-result">
+              <h4>Regalos identificados</h4>
+              <ul id="recognized-gifts"></ul>
+            </section>
+            <section class="gift-result uncertain-result">
+              <h4>No identificados con seguridad</h4>
+              <ul id="uncertain-gifts"></ul>
+              <p id="no-uncertain-gifts">No se detectaron otros regalos.</p>
+            </section>
+          </div>
+          <p class="ask-more" id="ask-more" role="status" hidden></p>
+          <div class="completion-actions">
+            <button class="primary-button" id="complete-mission" type="button" disabled>Completar misión <span aria-hidden="true">✦</span></button>
+            <p id="completion-message" role="status" hidden>¡Misión completada! El progreso se ha guardado en este navegador.</p>
+          </div>
+        </section>
+
+        <section class="learning-card" aria-labelledby="learning-title">
+          <h3 id="learning-title">¿Qué acaba de aprender Elfie?</h3>
+          <p>Elfie busca palabras de un catálogo fijo y aplica reglas sencillas para reconocer regalos. Una IA puede interpretar expresiones y contexto con más flexibilidad, pero esta demo no utiliza ningún modelo ni aprende de tus cartas.</p>
+        </section>
+      </div>
+      <div class="workshop-experience" id="workshop-experience" hidden>
+        <div class="simulation-banner"><span aria-hidden="true">✧</span><span><strong>Catálogo de demostración.</strong> Todos los productos, precios y existencias son simulados; no se realizan compras ni se consulta una tienda.</span></div>
+
+        <section class="workshop-examples" aria-labelledby="workshop-examples-title">
+          <h3 id="workshop-examples-title">Prueba un escenario</h3>
+          <div class="example-buttons">
+            <button class="example-button" type="button" data-workshop-example="valid" disabled>
+              <strong>Compra válida</strong><span>Dentro del presupuesto</span>
+            </button>
+            <button class="example-button" type="button" data-workshop-example="insufficient" disabled>
+              <strong>Presupuesto insuficiente</strong><span>Busca alternativas</span>
+            </button>
+            <button class="example-button" type="button" data-workshop-example="out-of-stock" disabled>
+              <strong>Producto agotado</strong><span>Revisa existencias</span>
+            </button>
+          </div>
+        </section>
+
+        <p class="catalog-status" id="catalog-status" role="status">Cargando el catálogo local...</p>
+        <form class="workshop-form" id="workshop-form">
+          <fieldset class="workshop-fieldset">
+            <legend>Elige uno o varios regalos</legend>
+            <div class="product-catalog" id="workshop-catalog" aria-describedby="catalog-status"></div>
+          </fieldset>
+          <div class="workshop-controls">
+            <label for="workshop-budget">Presupuesto máximo (€)
+              <input id="workshop-budget" name="budget" type="number" min="0" step="0.01" value="60" required>
+            </label>
+            <button class="primary-button" id="consult-workshop" type="submit" disabled>Consultar al taller <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-error" id="workshop-form-error" role="alert" hidden></p>
+        </form>
+
+        <section class="workshop-results analysis-results" id="workshop-results" aria-live="polite" hidden>
+          <h3 id="workshop-heading"></h3>
+          <p class="analysis-summary" id="workshop-summary"></p>
+          <div class="workshop-total"><span>Total estimado de la selección</span><strong id="workshop-total"></strong></div>
+          <ul class="workshop-warnings" id="workshop-warnings" hidden></ul>
+          <div class="gift-columns">
+            <section class="gift-result recognized-result">
+              <h4>Regalos disponibles</h4>
+              <ul id="workshop-available"></ul>
+              <p id="no-available-products">No hay regalos disponibles en esta selección.</p>
+            </section>
+            <section class="gift-result uncertain-result">
+              <h4>Regalos agotados</h4>
+              <ul id="workshop-out-of-stock"></ul>
+              <p id="no-out-of-stock">No hay productos agotados en esta selección.</p>
+            </section>
+          </div>
+          <section class="alternatives-result">
+            <h4>Alternativas más económicas disponibles</h4>
+            <div id="workshop-alternatives"></div>
+            <p id="no-workshop-alternatives">No hay alternativas más económicas en el catálogo para estos regalos.</p>
+          </section>
+          <div class="completion-actions">
+            <button class="primary-button" id="complete-workshop-mission" type="button" disabled>Completar misión <span aria-hidden="true">✦</span></button>
+            <p id="workshop-completion-message" role="status" hidden>¡Misión completada! El progreso se ha guardado en este navegador.</p>
+          </div>
+        </section>
+
+        <section class="learning-card" aria-labelledby="workshop-learning-title">
+          <h3 id="workshop-learning-title">¿Qué ha aprendido Elfie?</h3>
+          <p>Una automatización con reglas consulta datos conocidos y aplica condiciones explícitas. Un agente de IA puede decidir cuándo usar herramientas y trabajar con sus resultados, aunque necesita límites y supervisión. Esta misión solo simula reglas; no usa un agente ni una herramienta real.</p>
+        </section>
+      </div>
+    </dialog>
+  </body>
+</html>

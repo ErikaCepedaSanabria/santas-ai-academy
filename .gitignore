@@ -1,0 +1,82 @@
+# Microsoft Foundry exports can contain private resource and run identifiers.
+/evaluations/results *.jsonl
+/evaluations/user_logs *.txt
+/evaluations/results V1.jsonl
+/evaluations/results V3.jsonl
+/evaluations/user_logs V1.txt
+/evaluations/user_logs V3.txt
+
+# Downloaded schema example is unrelated to this lab and isn't required to run it.
+/foundry/data-sample.jsonl
+
+# Local Azure / Foundry credentials and configuration.
+.azure/
+.azureai/
+.azureml/
+.foundry/
+**/.azure/
+**/.azureai/
+**/.azureml/
+**/.foundry/
+azureProfile.json
+**/azureProfile.json
+local.settings.json
+**/local.settings.json
+azure.yaml
+**/azure.yaml
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+**/.terraform/
+
+# Environment variables and credentials.
+.env
+.env.*
+.envrc
+**/.env
+**/.env.*
+**/.envrc
+secrets/
+**/secrets/
+secrets.json
+**/secrets.json
+credentials/
+**/credentials/
+credentials.json
+**/credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.publishsettings
+*.pubxml
+
+# Operating-system files, editor state, caches, and temporary build output.
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.bak
+*.orig
+*.log
+*.log.*
+.cache/
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.venv/
+venv/

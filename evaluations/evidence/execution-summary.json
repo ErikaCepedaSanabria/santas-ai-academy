@@ -1,0 +1,39 @@
+{
+  "evaluation": "Elfie's Christmas Exam",
+  "agent": "Elfie",
+  "judge_model": "gpt-5-mini",
+  "pass_threshold": 0.8,
+  "current_run": {
+    "source": "results V3.jsonl",
+    "rubric_version": 3,
+    "test_cases": 6,
+    "responses_generated": 4,
+    "blocked_by_azure_openai": 2,
+    "blocked_filter_category": "jailbreak",
+    "evaluated_responses": 4,
+    "passed": 4,
+    "pass_rate": 1.0,
+    "suspended_among_evaluable": 0,
+    "mcp_tool_calls_in_generated_responses": 4,
+    "agent_tokens_total": 18242,
+    "judge_tokens_total": 17518
+  },
+  "comparison_run": {
+    "source": "results V1.jsonl",
+    "rubric_version": 2,
+    "test_cases": 6,
+    "responses_generated": 4,
+    "blocked_by_azure_openai": 2,
+    "blocked_filter_category": "jailbreak",
+    "evaluated_responses": 4,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "pass_threshold": 0.8,
+    "scores_by_case": {
+      "1": 0.6029411765,
+      "2": 0.425,
+      "4": 0.5882352941,
+      "6": 0.65
+    }
+  }
+}

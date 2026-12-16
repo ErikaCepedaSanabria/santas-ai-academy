@@ -1,0 +1,138 @@
+[
+  {
+    "id": "bicicleta-aventura",
+    "nombre": "Bicicleta de aventura",
+    "categoria": "Aventura",
+    "precio": 89.9,
+    "stock": 2,
+    "alternativas": ["patinete-rosa", "patines-lavanda"]
+  },
+  {
+    "id": "libro-cuentos",
+    "nombre": "Libro de cuentos navideños",
+    "categoria": "Libros",
+    "precio": 14.5,
+    "stock": 8,
+    "alternativas": ["libro-actividades"]
+  },
+  {
+    "id": "patines-lavanda",
+    "nombre": "Patines lavanda",
+    "categoria": "Deporte",
+    "precio": 54.9,
+    "stock": 0,
+    "alternativas": ["patinete-rosa"]
+  },
+  {
+    "id": "consola-aurora",
+    "nombre": "Consola Aurora",
+    "categoria": "Tecnología",
+    "precio": 149.99,
+    "stock": 1,
+    "alternativas": ["consola-retro"]
+  },
+  {
+    "id": "consola-retro",
+    "nombre": "Consola Retro",
+    "categoria": "Tecnología",
+    "precio": 89.99,
+    "stock": 4,
+    "alternativas": []
+  },
+  {
+    "id": "peluche-reno",
+    "nombre": "Peluche de reno",
+    "categoria": "Peluches",
+    "precio": 19.99,
+    "stock": 0,
+    "alternativas": ["peluche-zorro"]
+  },
+  {
+    "id": "muneca-nieve",
+    "nombre": "Muñeca copo de nieve",
+    "categoria": "Muñecas",
+    "precio": 29.99,
+    "stock": 0,
+    "alternativas": ["muneca-bailarina"]
+  },
+  {
+    "id": "videojuego-invierno",
+    "nombre": "Videojuego Aventura de invierno",
+    "categoria": "Videojuegos",
+    "precio": 44.99,
+    "stock": 0,
+    "alternativas": ["videojuego-aventura"]
+  },
+  {
+    "id": "telescopio-estelar",
+    "nombre": "Telescopio estelar",
+    "categoria": "Ciencia",
+    "precio": 49.99,
+    "stock": 4,
+    "alternativas": ["prismaticos-luna"]
+  },
+  {
+    "id": "set-construccion",
+    "nombre": "Set de construcción",
+    "categoria": "Construcción",
+    "precio": 34.99,
+    "stock": 3,
+    "alternativas": ["puzzle-estrellas"]
+  },
+  {
+    "id": "puzzle-estrellas",
+    "nombre": "Puzzle de estrellas",
+    "categoria": "Juegos de mesa",
+    "precio": 17.99,
+    "stock": 6,
+    "alternativas": ["libro-actividades"]
+  },
+  {
+    "id": "patinete-rosa",
+    "nombre": "Patinete rosa",
+    "categoria": "Aventura",
+    "precio": 39.9,
+    "stock": 5,
+    "alternativas": []
+  },
+  {
+    "id": "libro-actividades",
+    "nombre": "Libro de actividades",
+    "categoria": "Libros",
+    "precio": 9.99,
+    "stock": 12,
+    "alternativas": []
+  },
+  {
+    "id": "peluche-zorro",
+    "nombre": "Peluche de zorro",
+    "categoria": "Peluches",
+    "precio": 14.99,
+    "stock": 3,
+    "alternativas": []
+  },
+  {
+    "id": "muneca-bailarina",
+    "nombre": "Muñeca bailarina",
+    "categoria": "Muñecas",
+    "precio": 24.99,
+    "stock": 6,
+    "alternativas": ["peluche-zorro"]
+  },
+  {
+    "id": "videojuego-aventura",
+    "nombre": "Videojuego Aventura polar",
+    "categoria": "Videojuegos",
+    "precio": 29.99,
+    "stock": 4,
+    "alternativas": ["puzzle-estrellas"]
+  },
+  {
+    "id": "prismaticos-luna",
+    "nombre": "Prismáticos lunares",
+    "categoria": "Ciencia",
+    "precio": 27.99,
+    "stock": 0,
+    "alternativas": []
+  }
+]
