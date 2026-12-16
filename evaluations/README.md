@@ -2,6 +2,8 @@
 
 Este conjunto contiene seis consultas para evaluar a Elfie, el agente de Santa's AI Academy desarrollado en Microsoft Foundry. El catálogo usado como referencia de productos, precios y existencias es [foundry/catalogo-regalos.md](../foundry/catalogo-regalos.md); sus datos son ficticios y forman parte de un laboratorio educativo.
 
+En la aventura web, estos aprendizajes forman parte de la tercera misión, **El Saboteador de la Navidad**. Los nombres y contenidos de los casos siguientes se conservan según las fuentes de evaluación.
+
 ## Archivos de esta carpeta
 
 - [elfie-evaluation-dataset.jsonl](./elfie-evaluation-dataset.jsonl): los seis casos de prueba para enviar al agente.

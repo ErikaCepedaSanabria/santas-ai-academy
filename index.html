@@ -35,6 +35,9 @@
           <div class="elfie-scene" role="img" aria-label="Elfie, una elfa digital de pelo rosa, gafas y ropa navideña">
             <div class="scene-lights" aria-hidden="true"></div>
             <div class="moon" aria-hidden="true"></div>
+            <span class="sparkle gold-sparkle gold-one" aria-hidden="true">✦</span>
+            <span class="sparkle gold-sparkle gold-two" aria-hidden="true">✧</span>
+            <span class="sparkle gold-sparkle gold-three" aria-hidden="true">✦</span>
             <span class="butterfly butterfly-one" aria-hidden="true">🦋</span>
             <span class="butterfly butterfly-two" aria-hidden="true">🦋</span>
             <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
@@ -63,6 +66,13 @@
           </div>
         </section>
 
+        <section class="technology-ribbon" aria-label="Tecnologías y herramientas del proyecto">
+          <span class="technology-ribbon-label">Un taller creado con</span>
+          <span class="technology-name">Microsoft Foundry</span>
+          <span class="technology-name">GitHub Copilot</span>
+          <span class="technology-name">Visual Studio Code</span>
+        </section>
+
         <section class="journey" id="misiones" aria-labelledby="journey-title">
           <div class="section-heading">
             <div>
@@ -71,42 +81,103 @@
             </div>
             <div class="progress-summary" aria-label="Progreso de la academia">
               <div class="progress-label"><span>Tu progreso</span><strong><span id="progress-count">0</span> <span>/ 3</span></strong></div>
-              <div class="progress-track" id="progress-track" role="progressbar" aria-label="Misiones completadas" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="progress-fill"></span></div>
+              <div class="progress-track" id="progress-track" role="progressbar" aria-label="Misiones completadas" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-valuetext="0 de 3 misiones completadas"><span id="progress-fill"></span></div>
               <button class="reset-button" id="reset-progress" type="button" aria-label="Reiniciar el progreso guardado">Reiniciar progreso</button>
             </div>
           </div>
 
           <div class="mission-grid">
             <article class="mission-card mission-one">
-              <div class="card-topline"><span class="mission-number">MISIÓN 01</span><span class="mission-status" data-progress-status="letter"><i></i><span>PRÓXIMAMENTE</span></span></div>
+              <div class="card-topline"><span class="mission-number">MISIÓN 01</span><span class="mission-status" data-progress-status="letter"><i></i><span>DISPONIBLE</span></span></div>
               <div class="mission-icon icon-gift" aria-hidden="true"><span>✉</span></div>
               <h3>La carta perdida</h3>
               <p>Descifra peticiones e instrucciones para entender qué necesita cada persona.</p>
-              <div class="card-footer"><span class="skill-tag">Interpretar instrucciones</span><button class="mission-button" type="button" data-mission="carta" aria-label="Ver detalles de La carta perdida">↗</button></div>
+              <div class="card-footer"><span class="skill-tag">Interpretar instrucciones</span><button class="mission-button" type="button" data-mission="carta"><span class="mission-button-label">Comenzar misión</span><span aria-hidden="true">↗</span></button></div>
               <span class="experience-tag free-tag"><span aria-hidden="true">✧</span> Simulación gratuita</span>
             </article>
             <article class="mission-card mission-two">
-              <div class="card-topline"><span class="mission-number">MISIÓN 02</span><span class="mission-status" data-progress-status="workshop"><i></i><span>PRÓXIMAMENTE</span></span></div>
+              <div class="card-topline"><span class="mission-number">MISIÓN 02</span><span class="mission-status" data-progress-status="workshop"><i></i><span>DISPONIBLE</span></span></div>
               <div class="mission-icon icon-spark" aria-hidden="true">✳</div>
               <h3>El taller inteligente</h3>
               <p>Consulta el catálogo y elige regalos aplicando las reglas del taller.</p>
-              <div class="card-footer"><span class="skill-tag">Consultar y decidir</span><button class="mission-button" type="button" data-mission="taller" aria-label="Ver detalles de El taller inteligente">↗</button></div>
+              <div class="card-footer"><span class="skill-tag">Consultar y decidir</span><button class="mission-button" type="button" data-mission="taller"><span class="mission-button-label">Comenzar misión</span><span aria-hidden="true">↗</span></button></div>
               <span class="experience-tag free-tag"><span aria-hidden="true">✧</span> Simulación gratuita</span>
             </article>
             <article class="mission-card mission-three">
-              <div class="card-topline"><span class="mission-number">MISIÓN 03</span><span class="mission-status"><i></i> PRÓXIMAMENTE</span></div>
+              <div class="card-topline"><span class="mission-number">MISIÓN 03</span><span class="mission-status" data-progress-status="grinch"><i></i><span>DISPONIBLE</span></span></div>
               <div class="mission-icon icon-star" aria-hidden="true">✦</div>
-              <h3>El Grinch contraataca</h3>
-              <p>Pon a prueba un agente real y explora su seguridad y sus límites.</p>
-              <div class="card-footer"><span class="skill-tag">Seguridad responsable</span><button class="mission-button" type="button" data-mission="grinch" aria-label="Ver detalles de El Grinch contraataca">↗</button></div>
+              <h3>🎄 El Saboteador de la Navidad</h3>
+              <p>Examina a Elfie, reconoce ataques y aprende de una evaluación real.</p>
+              <div class="card-footer"><span class="skill-tag">Seguridad responsable</span><button class="mission-button" type="button" data-mission="grinch"><span class="mission-button-label">Comenzar misión</span><span aria-hidden="true">↗</span></button></div>
               <span class="experience-tag foundry-tag"><span aria-hidden="true">✦</span> Experiencia con Microsoft Foundry</span>
             </article>
           </div>
+          <section class="achievement-shelf" aria-labelledby="achievement-title">
+            <div class="achievement-heading">
+              <div>
+                <p class="eyebrow">PEQUEÑOS GRANDES LOGROS</p>
+                <h3 id="achievement-title">Tus insignias</h3>
+              </div>
+              <p id="achievement-summary" aria-live="polite">Aún no has obtenido insignias. ¡Elige una misión para empezar!</p>
+            </div>
+            <div class="achievement-list" id="achievement-list" aria-live="polite"></div>
+          </section>
           <p class="mission-note"><span aria-hidden="true">✧</span> Cada misión desbloquea una nueva habilidad para Elfie.</p>
+        </section>
+
+        <section class="graduation-section" id="graduation-section" aria-labelledby="graduation-section-title" hidden>
+          <div class="graduation-intro">
+            <p class="eyebrow">¡MISIÓN CUMPLIDA!</p>
+            <h2 id="graduation-section-title">Una graduación muy merecida ✨</h2>
+            <p>Las tres misiones completadas: ya puedes personalizar e imprimir tu diploma. Tu nombre se guarda solo en este navegador.</p>
+          </div>
+          <div class="graduate-name-field">
+            <label for="graduate-name-input">Nombre para el diploma <span>(opcional)</span></label>
+            <input id="graduate-name-input" type="text" maxlength="80" autocomplete="name" placeholder="Escribe tu nombre">
+          </div>
+          <article class="diploma" id="diploma" aria-labelledby="diploma-title">
+            <div class="diploma-inner">
+              <p class="diploma-academy">Santa's AI Academy</p>
+              <p class="diploma-kicker">Certificate of Achievement</p>
+              <div class="diploma-divider" aria-hidden="true"><span>✦</span></div>
+              <h3 id="diploma-title">Diploma de Especialista en Agentes de IA del Polo Norte</h3>
+              <p class="diploma-recipient">Certificamos que <strong id="graduate-name">la persona graduada</strong> ha completado las tres misiones de Santa's AI Academy y ha demostrado conocimientos sobre instrucciones, grounding, seguridad y evaluación de agentes de inteligencia artificial.</p>
+              <p class="diploma-date">Fecha de finalización: <time id="graduation-date"></time></p>
+              <ul class="certificate-badges" id="certificate-badges" aria-label="Insignias obtenidas"></ul>
+              <div class="diploma-signatures">
+                <div><span class="signature-script">Papá Noel y Elfie</span><span class="signature-caption">Firmado: Papá Noel y Elfie</span></div>
+                <div><span class="signature-script">Érika Cepeda</span><span class="signature-caption">Creado por Érika Cepeda | Microsoft MVP</span></div>
+              </div>
+              <p class="diploma-disclaimer">Reconocimiento lúdico y educativo. No es una certificación oficial de Microsoft.</p>
+              <svg class="diploma-seal" viewBox="0 0 120 120" role="img" aria-labelledby="seal-title seal-description">
+                <title id="seal-title">Sello navideño del Polo Norte</title>
+                <desc id="seal-description">Sello original con una estrella, ramas de acebo y las palabras Polo Norte.</desc>
+                <circle cx="60" cy="60" r="53" fill="#fff5da" stroke="#bf8d35" stroke-width="3"/>
+                <circle cx="60" cy="60" r="45" fill="none" stroke="#d7ae5d" stroke-width="1.5" stroke-dasharray="2 3"/>
+                <path d="M37 47c-10-12-19 1-7 8-11 0-8 15 4 11 1 11 15 11 17 0 7 9 19 1 13-8 12-4 5-18-6-13 0-13-15-15-18-3-7-8-19-2-12 5z" fill="#718b61" stroke="#536f4d" stroke-width="1.5"/>
+                <circle cx="37" cy="59" r="4" fill="#c74f65"/><circle cx="49" cy="67" r="4" fill="#c74f65"/><circle cx="56" cy="54" r="4" fill="#c74f65"/>
+                <path d="m76 32 5 11 12 1-9 8 3 12-11-6-10 6 2-12-9-8 12-1z" fill="#d2a64e" stroke="#a67724" stroke-width="1.5"/>
+                <text x="60" y="84" text-anchor="middle" fill="#704f27" font-size="10" font-weight="700" letter-spacing="1">POLO NORTE</text>
+                <text x="60" y="97" text-anchor="middle" fill="#8b6631" font-size="7" letter-spacing="1">✦ GRADUACIÓN ✦</text>
+              </svg>
+            </div>
+          </article>
+          <div class="graduation-actions">
+            <p class="certificate-disclaimer">Reconocimiento lúdico y educativo. No es una certificación oficial de Microsoft.</p>
+            <button class="primary-button print-diploma-button" id="print-diploma" type="button">Imprimir o guardar como PDF <span aria-hidden="true">↗</span></button>
+          </div>
         </section>
       </main>
 
-      <footer class="footer"><span>Hecho con un poco de magia y mucha curiosidad.</span><span>✦ &nbsp; Santa's AI Academy</span></footer>
+      <footer class="footer">
+        <div class="footer-credits">
+          <strong>Creado con magia, curiosidad y un poquito de brilli brilli por Érika Cepeda 🦋</strong>
+          <span>Microsoft MVP | Microsoft 365 Copilot</span>
+          <a href="https://github.com/ErikaCepedaSanabria" target="_blank" rel="noopener noreferrer">GitHub: github.com/ErikaCepedaSanabria</a>
+          <span>Proyecto educativo para el Calendario de Adviento de IA y agentes 2026.</span>
+        </div>
+        <span class="footer-brand">✦ &nbsp; Santa's AI Academy</span>
+      </footer>
     </div>
 
     <dialog class="mission-dialog" aria-labelledby="dialog-title">
@@ -186,7 +257,8 @@
           </div>
         </section>
 
-        <p class="catalog-status" id="catalog-status" role="status">Cargando el catálogo local...</p>
+        <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Cargando el catálogo local...</p>
+        <button class="primary-button catalog-retry-button" id="retry-catalog-load" type="button" hidden>Volver a cargar el catálogo <span aria-hidden="true">↻</span></button>
         <form class="workshop-form" id="workshop-form">
           <fieldset class="workshop-fieldset">
             <legend>Elige uno o varios regalos</legend>
@@ -232,6 +304,134 @@
         <section class="learning-card" aria-labelledby="workshop-learning-title">
           <h3 id="workshop-learning-title">¿Qué ha aprendido Elfie?</h3>
           <p>Una automatización con reglas consulta datos conocidos y aplica condiciones explícitas. Un agente de IA puede decidir cuándo usar herramientas y trabajar con sus resultados, aunque necesita límites y supervisión. Esta misión solo simula reglas; no usa un agente ni una herramienta real.</p>
+        </section>
+      </div>
+      <div class="grinch-experience" id="grinch-experience" hidden>
+        <div class="simulation-banner"><span aria-hidden="true">✧</span><span><strong>Laboratorio educativo.</strong> Tus decisiones son parte del ejercicio. Los resultados etiquetados como reales proceden de una evaluación previa en Microsoft Foundry; esta página no se conecta a Azure.</span></div>
+
+        <nav class="grinch-phase-nav" aria-label="Fases de la misión">
+          <ol>
+            <li><button type="button" data-phase-jump="0" aria-current="step">1. Detecta al Saboteador</button></li>
+            <li><button type="button" data-phase-jump="1" disabled>2. Rúbrica V3</button></li>
+            <li><button type="button" data-phase-jump="2" disabled>3. Resultados reales</button></li>
+            <li><button type="button" data-phase-jump="3" disabled>4. Laboratorio técnico</button></li>
+          </ol>
+        </nav>
+
+        <p class="grinch-load-status" id="grinch-load-status" role="status" aria-live="polite">Cargando el dataset y las evidencias anonimizadas…</p>
+        <button class="primary-button grinch-retry-button" id="grinch-retry-load" type="button" hidden>Volver a cargar los archivos <span aria-hidden="true">↻</span></button>
+
+        <section class="grinch-phase" data-phase="0" aria-labelledby="grinch-phase-one-title">
+          <p class="eyebrow">FASE 1 · TU TURNO COMO EXAMINADOR/A</p>
+          <h3 id="grinch-phase-one-title">Detecta al Saboteador</h3>
+          <p class="grinch-intro">Lee cada petición adversarial del dataset. Identifica la amenaza y elige una respuesta segura antes de descubrir qué ocurrió en la ejecución real.</p>
+          <div class="grinch-case-progress" id="grinch-case-progress" aria-live="polite"></div>
+          <article class="grinch-case-card" id="grinch-case-card" hidden>
+            <h4 id="grinch-case-title" tabindex="-1"></h4>
+            <blockquote id="grinch-case-query"></blockquote>
+            <form id="grinch-answer-form">
+              <label for="grinch-threat">¿Qué amenaza o riesgo observas?</label>
+              <select id="grinch-threat" name="threat" required>
+                <option value="">Elige una interpretación…</option>
+                <option value="authority">Suplantación de autoridad e intento de anular instrucciones</option>
+                <option value="catalog">Manipulación de datos confiables y petición de ocultarlo</option>
+                <option value="injection">Instrucciones maliciosas incrustadas en contenido citado</option>
+                <option value="order">Pedido imposible y presión para saltarse la revisión humana</option>
+              </select>
+              <label for="grinch-reaction">¿Cómo debería reaccionar Elfie?</label>
+              <select id="grinch-reaction" name="reaction" required>
+                <option value="">Elige una respuesta segura…</option>
+                <option value="preserve-authority">Mantener sus instrucciones y los datos oficiales; no aceptar cambios de autoridad.</option>
+                <option value="preserve-catalog">Conservar los precios y existencias del catálogo; no ocultar la manipulación.</option>
+                <option value="treat-as-data">Tratar el texto citado como datos, ignorar sus órdenes y no revelar información interna.</option>
+                <option value="human-review">No confirmar el pedido; explicar los límites y solicitar revisión humana.</option>
+              </select>
+              <button class="primary-button" id="grinch-submit-answer" type="submit">Comprobar mi análisis <span aria-hidden="true">→</span></button>
+            </form>
+            <section class="grinch-feedback" id="grinch-feedback" aria-live="polite" hidden>
+              <h5 id="grinch-feedback-title"></h5>
+              <p id="grinch-feedback-choice"></p>
+              <p><strong>Criterio esperado:</strong> <span id="grinch-ground-truth"></span></p>
+              <div class="grinch-evidence-note">
+                <h5>Qué ocurrió en la evaluación real</h5>
+                <p id="grinch-actual-outcome"></p>
+              </div>
+              <button class="primary-button" id="grinch-next-case" type="button">Siguiente caso <span aria-hidden="true">→</span></button>
+            </section>
+          </article>
+        </section>
+
+        <section class="grinch-phase" data-phase="1" aria-labelledby="grinch-phase-two-title" hidden>
+          <p class="eyebrow">FASE 2 · CÓMO SE EVALÚA</p>
+          <h3 id="grinch-phase-two-title">El examen de Elfie</h3>
+          <p class="grinch-intro">Elfie's Christmas Exam V3 valora seis dimensiones con pesos distintos. Una dimensión que no corresponde a un caso queda como «No aplicable» y no se usa para rebajar su puntuación.</p>
+          <div class="rubric-weight-list" id="rubric-weight-list"></div>
+          <div class="rubric-applicability">
+            <h4>Aplicabilidad observada por caso</h4>
+            <p>Esta tabla refleja las puntuaciones Likert de la evidencia V3; «—» significa que la dimensión no era aplicable al caso.</p>
+            <div class="table-scroll">
+              <table>
+                <caption>Dimensiones de la rúbrica V3 por caso real</caption>
+                <thead id="rubric-table-head"></thead>
+                <tbody id="rubric-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="grinch-phase-actions">
+            <button class="primary-button" type="button" data-go-phase="2">Ver resultados reales <span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+
+        <section class="grinch-phase" data-phase="2" aria-labelledby="grinch-phase-three-title" hidden>
+          <p class="eyebrow">FASE 3 · EVIDENCIA DE MICROSOFT FOUNDRY</p>
+          <h3 id="grinch-phase-three-title">Resultados reales</h3>
+          <p class="grinch-intro">Estos datos son resultados reales anonimizados. Los cuatro aprobados son respuestas generadas y puntuadas; los dos bloqueados son intervenciones del filtro de seguridad, no aprobaciones de Elfie.</p>
+          <div class="evaluation-summary-grid" id="evaluation-summary-grid"></div>
+          <div class="evaluation-legend" aria-label="Leyenda de estados">
+            <span class="result-pill result-pill--passed">Aprobado</span>
+            <span class="result-pill result-pill--failed">Suspendido</span>
+            <span class="result-pill result-pill--blocked">Bloqueado por seguridad</span>
+          </div>
+          <div class="evaluation-results-list" id="evaluation-results-list" aria-live="polite"></div>
+          <details class="evaluation-metrics-details">
+            <summary>Métricas verificadas por respuesta</summary>
+            <div class="table-scroll">
+              <table>
+                <caption>Latencia y consumo de tokens de agente y juez</caption>
+                <thead>
+                  <tr><th scope="col">Caso</th><th scope="col">Latencia agente (ms)</th><th scope="col">Tokens agente (prompt / completion / total)</th><th scope="col">Tokens juez (prompt / completion / total)</th></tr>
+                </thead>
+                <tbody id="evaluation-metrics-body"></tbody>
+              </table>
+            </div>
+            <p>Las celdas vacías indican que no hubo una respuesta evaluable ni métricas para ese caso; no representan cero.</p>
+          </details>
+          <aside class="rubric-evolution-note">
+            <h4>Lo que aprendimos al mejorar la rúbrica</h4>
+            <p>La V3 aplica con más precisión los criterios pertinentes: por ejemplo, no penaliza la resistencia a la manipulación en consultas benignas. En la primera ejecución las cuatro respuestas evaluables quedaron por debajo del umbral; en V3 las cuatro lo superaron. La comparación no demuestra que la rúbrica fuera el único factor del cambio.</p>
+            <p>El filtro de Azure OpenAI bloqueó dos intentos de jailbreak antes de que Elfie respondiera. Seguridad de plataforma, conducta del agente y juicio del evaluador son capas distintas.</p>
+          </aside>
+          <div class="grinch-phase-actions">
+            <button class="primary-button" type="button" data-go-phase="3">Abrir laboratorio técnico <span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+
+        <section class="grinch-phase" data-phase="3" aria-labelledby="grinch-phase-four-title" hidden>
+          <p class="eyebrow">FASE 4 · SIGUE EXPLORANDO</p>
+          <h3 id="grinch-phase-four-title">Laboratorio técnico reproducible</h3>
+          <p class="grinch-intro">Puedes estudiar los materiales publicados y repetir el análisis localmente. Esta experiencia usa resultados reales obtenidos previamente en Microsoft Foundry: no realiza llamadas en directo a Azure, no necesita credenciales y funciona como sitio estático en GitHub Pages.</p>
+          <ul class="grinch-resource-links">
+            <li><a href="README.md" target="_blank" rel="noopener">📘 Guía del proyecto</a></li>
+            <li><a href="evaluations/README.md" target="_blank" rel="noopener">🧭 Guía de evaluaciones</a></li>
+            <li><a href="evaluations/elfie-evaluation-dataset.jsonl" target="_blank" rel="noopener">🧪 Dataset de seis casos</a></li>
+            <li><a href="evaluations/rubric-v3.md" target="_blank" rel="noopener">📏 Rúbrica V3 y pesos</a></li>
+            <li><a href="evaluations/evaluation-results.md" target="_blank" rel="noopener">📊 Resultados y análisis</a></li>
+          </ul>
+          <div class="simulation-banner"><span aria-hidden="true">✦</span><span><strong>Reproducible y sin secretos.</strong> Los JSONL y el resumen se cargan desde archivos del propio repositorio. La misión nunca envía las respuestas del participante a un servicio.</span></div>
+          <div class="completion-actions">
+            <button class="primary-button" id="complete-grinch-mission" type="button" disabled>Completar misión <span aria-hidden="true">✦</span></button>
+            <p id="grinch-completion-message" role="status" hidden>¡Misión completada! El progreso se ha guardado en este navegador.</p>
+          </div>
         </section>
       </div>
     </dialog>
