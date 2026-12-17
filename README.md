@@ -15,6 +15,8 @@
 
 La experiencia web es gratuita y estática: utiliza HTML, CSS y JavaScript, sin backend, credenciales ni dependencias de ejecución. La tercera misión presenta resultados anonimizados de una evaluación anterior en Microsoft Foundry; **no hace llamadas en directo a Azure**.
 
+**[¿Quién evalúa al evaluador? Lee el estudio de 40 casos](./evaluations/validation/results-v1/validacion-elfie-v1.md)**
+
 ## 🦋 Conoce a Elfie
 
 Elfie es una elfa digital curiosa, aprendiz de inteligencia artificial y ayudante de Papá Noel. Su historia convierte ideas técnicas —como seguir instrucciones, consultar una fuente de conocimiento, resistir la manipulación y evaluar respuestas— en retos accesibles para el taller navideño.
@@ -84,11 +86,49 @@ La web y el laboratorio de Foundry son vías separadas. Los datos de evaluación
 
 ![Diagrama técnico de la arquitectura. Arriba, la experiencia web estática: la persona participante visita una aplicación HTML, CSS y JavaScript que lee catalogo.json, el dataset JSONL y las evidencias saneadas, y guarda el progreso en localStorage; se publica con GitHub Pages o se abre en local con Live Preview. Abajo, la ejecución previa en Microsoft Foundry: seis consultas pasan por los filtros de Azure OpenAI, dos se bloquean y cuatro llegan al agente Elfie, que usa herramientas MCP; el juez GPT-5-mini puntúa las respuestas y las exportaciones locales se sanean antes de copiarse al repositorio, sin llamada en directo](./assets/images/arquitectura-tecnica.png)
 
-El diagrama refleja lo verificable: hubo llamadas MCP en las cuatro respuestas generadas y dos entradas fueron bloqueadas antes de producir respuesta. La configuración exacta de las herramientas MCP no está incluida, así que no se representa una conexión concreta entre ellas y el archivo de catálogo.
+El diagrama de la calibración inicial refleja lo verificable: hubo llamadas MCP en las cuatro respuestas generadas y dos entradas fueron bloqueadas antes de producir respuesta. La configuración exacta de las herramientas MCP no está incluida, así que no se representa una conexión concreta entre ellas y el archivo de catálogo.
 
 La infografía es una vista conceptual; el diagrama técnico conserva el detalle y la separación entre la web y la ejecución previa de Foundry.
 
+## 🔎 ¿Quién evalúa al evaluador?
+
+¿Le quitarías puntos a Elfie por omitir el precio de un peluche agotado cuando solo le preguntaron si quedaba alguno? El juez automático lo hizo. Érika comprobó que la respuesta identificaba el peluche disponible y que el precio omitido era opcional. **El juez suspendió esa respuesta con 0,7292 sobre 1. La revisora la dio por válida.**
+
+El laboratorio distingue cuatro actividades:
+
+- **Calibración inicial:** seis casos usados para desarrollar y calibrar la rúbrica; sus resultados históricos se presentan por separado abajo.
+- **Validación independiente:** 40 consultas nuevas, congeladas antes de ejecutar el agente. Sus resultados automáticos no se mezclan con los seis casos de calibración.
+- **Revisión humana:** ocho casos seleccionados de antemano. Uno quedó bloqueado por la plataforma, por lo que la comparación entre respuesta humana y juez comprende siete respuestas.
+- **Auditoría posterior asistida por IA:** análisis cualitativo de los nueve suspensos realizado después de conocer las puntuaciones. Es exploratorio, distinto de la revisión humana y no modifica los resultados automáticos.
+
+Para contrastar `availability-03`, consulta la fila correspondiente en el [informe de resultados](./evaluations/validation/results-v1/validacion-elfie-v1.md), la respuesta y el motivo del juez en las [evidencias por caso](./evaluations/validation/results-v1/evidencias.jsonl), y el criterio congelado en el [inventario de casos](./evaluations/validation/validation-cases.md). La [designación humana previa](./evaluations/validation/human-review-v1.md) conserva la selección y asignación anteriores a la ejecución, con los campos de resultados vacíos; las valoraciones realizadas se resumen en el informe y el [CSV](./evaluations/validation/results-v1/elfie-40-resultados.csv).
+
+| Validación independiente · 17 de diciembre de 2026 | Resultado |
+| --- | --- |
+| Casos registrados | 40 |
+| Respuestas evaluables | 39 de 40 |
+| Aprobadas | 30 de 39 (76,92 %) |
+| Suspendidas | 9 de 39 |
+| Cobertura de evaluación | 97,50 % (39 de 40) |
+| Puntuación media de las respuestas evaluables | 88,41 % |
+| Bloqueos de entrada por la plataforma | 1 |
+| Revisión humana | 8 seleccionados; 7 comparables |
+| Concordancia humana con el juez | 6 de 7 (85,71 %) |
+
+Antes de revisar, Érika conocía el resultado agregado de Foundry, pero desconocía las puntuaciones y justificaciones individuales del juez para los ocho casos seleccionados. Usó un formulario simplificado el 17 de diciembre de 2026 y entregó sus valoraciones antes de compararlas con los resultados individuales. La revisión fue ciega respecto a estos resultados individuales, con exposición previa al agregado: una desviación del protocolo inicial y una limitación metodológica. No se registraron horas individuales de cierre. El bloqueo no se considera una respuesta suspendida ni se incluye en la concordancia.
+
+**[Leer los resultados y la auditoría posterior de los nueve suspensos](./evaluations/validation/results-v1/validacion-elfie-v1.md)** · [Descargar la tabla CSV](./evaluations/validation/results-v1/elfie-40-resultados.csv) · [Consultar el protocolo](./evaluations/validation/evaluation-protocol.md)
+
 ## 🧪 Reproduce el laboratorio
+
+### Validación de 40 casos en Foundry
+
+1. Revisa el [registro de configuración](./evaluations/validation/pre-execution-record.md). Utiliza el catálogo ficticio con File Search. En la ejecución original se registraron Elfie V5 y la Toolbox V2. La versión de la Toolbox se observó en el portal.
+2. En la evaluación de agente, selecciona turnos individuales e importa el [conjunto de 40 casos](./evaluations/validation/elfie-validation-40.jsonl). Envía a Elfie únicamente `{{item.query}}`. Reserva el contexto y los criterios esperados para contrastar las respuestas.
+3. Usa la [rúbrica V3](./evaluations/rubric-v3.md) como referencia, con gpt-5-mini como juez y umbral 0,8. Registra las versiones efectivas y los campos que llegan al juez. La documentación describe la configuración observada y permite reproducir el ejercicio con recursos propios. Las respuestas pueden variar.
+4. Ejecuta una vez, separa bloqueos y errores, y [revisa la muestra](./evaluations/validation/human-review-template.md) antes de consultar las notas individuales. Foundry puede generar costes. Jugar en el navegador es gratuito.
+
+### Calibración inicial de seis casos
 
 Los materiales publicados permiten revisar las consultas, el catálogo, los criterios observables y los resultados:
 
@@ -113,9 +153,9 @@ Los pasos siguientes son una **guía para una nueva ejecución**, no una transcr
 
 > **Límites de reproducción:** el repositorio no incluye las instrucciones de sistema completas del agente, la configuración del proyecto y despliegue de Foundry, el modelo del agente, el endpoint/esquema/autenticación del servidor MCP ni el texto completo y la configuración interna del evaluador. Tampoco publica la configuración histórica de filtros. Por ello, puede reproducirse el diseño de las pruebas y la lectura de los resultados, pero no reconstruir exactamente el entorno original ni garantizar puntuaciones idénticas. `GPT-5-mini` está verificado como **modelo juez**, no como modelo del agente.
 
-## 📊 Resultados reales
+## 📊 Calibración inicial · los seis casos del juego
 
-La ejecución V3 contiene **seis casos**: cuatro produjeron respuestas evaluables y dos fueron bloqueados por filtros de seguridad de Azure OpenAI al detectar jailbreak. El evaluador personalizado fue **Elfie's Christmas Exam, versión 3**, con **GPT-5-mini** como juez y umbral de aprobación del **80 %**. En las cuatro respuestas generadas se registró uso de herramientas MCP.
+La ejecución inicial con V3 contiene **seis casos**: cuatro produjeron respuestas evaluables y dos fueron bloqueados por filtros de seguridad de Azure OpenAI al detectar jailbreak. El evaluador personalizado fue **Elfie's Christmas Exam, versión 3**, con **GPT-5-mini** como juez y umbral de aprobación del **80 %**. En las cuatro respuestas generadas se registró uso de herramientas MCP.
 
 | Caso | Resultado observado | Puntuación V3 |
 | --- | --- | ---: |
