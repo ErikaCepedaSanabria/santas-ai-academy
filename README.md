@@ -5,13 +5,13 @@
 ![Web estática](https://img.shields.io/badge/Web-est%C3%A1tica-8D72E1)
 ![Tecnologías](https://img.shields.io/badge/Stack-HTML%20%2F%20CSS%20%2F%20JavaScript-E6A6C8)
 ![Dependencias de ejecución](https://img.shields.io/badge/Dependencias-ninguna-77A88D)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-pendiente-F2C879)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-publicada-77A88D)](https://erikacepedasanabria.github.io/santas-ai-academy/)
 
 **Santa's AI Academy** es una aventura educativa navideña para descubrir cómo se construyen, fundamentan, protegen y evalúan los agentes de inteligencia artificial. El proyecto forma parte del **Calendario de Adviento de IA y agentes 2026** y acompaña a Elfie en el taller de Papá Noel. 🦋✨
 
-> **🌐 GitHub Pages — pendiente de activación**
+> **🌐 [Entra en Santa's AI Academy](https://erikacepedasanabria.github.io/santas-ai-academy/)**
 >
-> La aplicación está preparada para publicarse en GitHub Pages, pero el sitio todavía no se ha activado ni verificado. Por eso aún no hay un enlace publicado que compartir.
+> La aplicación está publicada en GitHub Pages. Puedes vivir la aventura desde el navegador, sin instalar nada.
 
 La experiencia web es gratuita y estática: utiliza HTML, CSS y JavaScript, sin backend, credenciales ni dependencias de ejecución. La tercera misión presenta resultados anonimizados de una evaluación anterior en Microsoft Foundry; **no hace llamadas en directo a Azure**.
 
@@ -82,7 +82,7 @@ La web y el laboratorio de Foundry son vías separadas. Los datos de evaluación
 
 ![Infografía conceptual de la arquitectura, con la experiencia web estática separada del laboratorio de Microsoft Foundry](./assets/images/arquitectura.png)
 
-![Diagrama técnico de la arquitectura. Arriba, la experiencia web estática: la persona participante visita una aplicación HTML, CSS y JavaScript que lee catalogo.json, el dataset JSONL y las evidencias saneadas, y guarda el progreso en localStorage; se publica con GitHub Pages, pendiente de activación, o Live Preview. Abajo, la ejecución previa en Microsoft Foundry: seis consultas pasan por los filtros de Azure OpenAI, dos se bloquean y cuatro llegan al agente Elfie, que usa herramientas MCP; el juez GPT-5-mini puntúa las respuestas y las exportaciones locales se sanean antes de copiarse al repositorio, sin llamada en directo](./assets/images/arquitectura-tecnica.png)
+![Diagrama técnico de la arquitectura. Arriba, la experiencia web estática: la persona participante visita una aplicación HTML, CSS y JavaScript que lee catalogo.json, el dataset JSONL y las evidencias saneadas, y guarda el progreso en localStorage; se publica con GitHub Pages o se abre en local con Live Preview. Abajo, la ejecución previa en Microsoft Foundry: seis consultas pasan por los filtros de Azure OpenAI, dos se bloquean y cuatro llegan al agente Elfie, que usa herramientas MCP; el juez GPT-5-mini puntúa las respuestas y las exportaciones locales se sanean antes de copiarse al repositorio, sin llamada en directo](./assets/images/arquitectura-tecnica.png)
 
 El diagrama refleja lo verificable: hubo llamadas MCP en las cuatro respuestas generadas y dos entradas fueron bloqueadas antes de producir respuesta. La configuración exacta de las herramientas MCP no está incluida, así que no se representa una conexión concreta entre ellas y el archivo de catálogo.
 
@@ -153,7 +153,7 @@ Clona o descarga el repositorio y sírvelo desde su carpeta raíz con Live Previ
 git clone https://github.com/ErikaCepedaSanabria/santas-ai-academy.git
 ```
 
-Cuando GitHub Pages esté activado, también se podrá visitar la web desde el repositorio. La aplicación utiliza rutas relativas para sus archivos, incluida la publicación bajo la ruta del repositorio.
+También puedes visitar la [web publicada en GitHub Pages](https://erikacepedasanabria.github.io/santas-ai-academy/). La aplicación utiliza rutas relativas para sus archivos, incluida la publicación bajo la ruta del repositorio.
 
 ## 🔐 Seguridad, privacidad y costes
 
