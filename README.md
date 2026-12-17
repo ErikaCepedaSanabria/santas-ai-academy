@@ -11,6 +11,8 @@
 
 > **🌐 [Entra en Santa's AI Academy](https://erikacepedasanabria.github.io/santas-ai-academy/)**
 >
+> **📰 [Santa’s AI Academy · ¿Quién evalúa al evaluador?](https://mstechgeeks.com/santas-ai-academy-evaluacion-agentes-ia/)**
+>
 > La aplicación está publicada en GitHub Pages. Puedes vivir la aventura desde el navegador, sin instalar nada.
 
 La experiencia web es gratuita y estática: utiliza HTML, CSS y JavaScript, sin backend, credenciales ni dependencias de ejecución. La tercera misión presenta resultados anonimizados de una evaluación anterior en Microsoft Foundry; **no hace llamadas en directo a Azure**.
