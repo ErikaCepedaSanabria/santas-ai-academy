@@ -68,7 +68,7 @@ El catálogo de 17 regalos y sus existencias y precios son **ficticios**, creado
 
 Solo necesitas un navegador moderno y acceso al sitio estático. Para ejecutar una copia local, usa **Live Preview de Visual Studio Code** u otro servidor HTTP estático. No necesitas instalar Python, Node.js, paquetes, un backend ni credenciales para usar la aplicación.
 
-Los nombres de productos y tecnologías se muestran como texto; no se utilizan ni recrean logotipos oficiales.
+En la aplicación, los nombres de productos y tecnologías se muestran como texto. El diagrama técnico de la sección Arquitectura incluye logotipos oficiales solo para identificar cada tecnología; son marcas de sus respectivos titulares y su uso no implica respaldo.
 
 ### Así es la experiencia web
 
@@ -82,34 +82,11 @@ La web y el laboratorio de Foundry son vías separadas. Los datos de evaluación
 
 ![Infografía conceptual de la arquitectura, con la experiencia web estática separada del laboratorio de Microsoft Foundry](./assets/images/arquitectura.png)
 
-```mermaid
-flowchart LR
-  subgraph web["Experiencia web estática · gratuita"]
-    participant["Participante"] --> site["HTML · CSS · JavaScript"]
-    site --> catalog["catalogo.json"]
-    site --> dataset["Dataset JSONL"]
-    site --> evidence["Evidencias saneadas JSONL/JSON"]
-    site <--> storage["localStorage del navegador<br/>progreso y nombre del diploma"]
-    host["GitHub Pages, cuando se active<br/>o Live Preview"] --> site
-  end
-
-  subgraph lab["Ejecución previa del laboratorio · Microsoft Foundry"]
-    tests["Dataset de seis consultas"] --> filters["Filtros de seguridad<br/>Azure OpenAI"]
-    filters -->|consultas permitidas| agent["Agente Elfie"]
-    filters -->|dos detecciones jailbreak| blocked["Solicitudes bloqueadas<br/>sin respuesta del agente"]
-    agent <-->|llamadas MCP registradas| mcp["Herramientas MCP<br/>configuración histórica no publicada"]
-    agent --> judge["Elfie's Christmas Exam V3<br/>juez GPT-5-mini"]
-    judge --> raw["Exportaciones originales<br/>solo locales e ignoradas por Git"]
-    blocked --> raw
-    raw --> sanitize["Saneamiento de evidencias"]
-  end
-
-  sanitize -. "copia saneada incorporada al repositorio; no es una llamada en directo" .-> evidence
-```
+![Diagrama técnico de la arquitectura. Arriba, la experiencia web estática: la persona participante visita una aplicación HTML, CSS y JavaScript que lee catalogo.json, el dataset JSONL y las evidencias saneadas, y guarda el progreso en localStorage; se publica con GitHub Pages, pendiente de activación, o Live Preview. Abajo, la ejecución previa en Microsoft Foundry: seis consultas pasan por los filtros de Azure OpenAI, dos se bloquean y cuatro llegan al agente Elfie, que usa herramientas MCP; el juez GPT-5-mini puntúa las respuestas y las exportaciones locales se sanean antes de copiarse al repositorio, sin llamada en directo](./assets/images/arquitectura-tecnica.png)
 
 El diagrama refleja lo verificable: hubo llamadas MCP en las cuatro respuestas generadas y dos entradas fueron bloqueadas antes de producir respuesta. La configuración exacta de las herramientas MCP no está incluida, así que no se representa una conexión concreta entre ellas y el archivo de catálogo.
 
-La infografía es una vista conceptual; el diagrama Mermaid conserva el detalle técnico y la separación entre la web y la ejecución previa de Foundry.
+La infografía es una vista conceptual; el diagrama técnico conserva el detalle y la separación entre la web y la ejecución previa de Foundry.
 
 ## 🧪 Reproduce el laboratorio
 
